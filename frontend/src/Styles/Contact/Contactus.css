@@ -1,0 +1,115 @@
+.contact-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.contact-subtitle {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 0.5rem;
+}
+
+.contact-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.contact-description {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+.contact-methods {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.contact-card {
+  flex: 1 1 250px;
+  max-width: 300px;
+  padding: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+}
+
+.contact-icon {
+  font-size: 1.75rem;
+  color: #111827;
+  background-color: #f3f4f6;
+  padding: 1rem;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.contact-card-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #111827;
+}
+
+.contact-card-text {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+  line-height: 1.4;
+}
+
+.contact-link {
+  font-size: 0.875rem;
+  color: #1f2937;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.underline-hover:hover {
+  text-decoration: underline;
+  color: #3b82f6;
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 2rem 1rem;
+  }
+
+  .contact-header {
+    margin-bottom: 2rem;
+  }
+
+  .contact-title {
+    font-size: 1.5rem;
+  }
+
+  .contact-subtitle,
+  .contact-description,
+  .contact-card-title,
+  .contact-card-text,
+  .contact-link {
+    font-size: 0.875rem;
+  }
+
+  .contact-methods {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+}
